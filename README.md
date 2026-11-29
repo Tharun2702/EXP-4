@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Tharun.R| **Reg. No.:** | 26016280|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 29/11/2026| **Batch / Section:** | |
 
 ---
 
